@@ -10,6 +10,7 @@ List of SaaS boilerplates (starter kits) by stack
 
 ## Node.js (Javascript)
 
+- Hype Stack. **Open Source**. https://github.com/BetterTyped/hype-stack
 - React SaaS - Free and open source SaaS Boilerplate https://react-saas.com/
 - Nextless JS https://nextlessjs.com
 - Modern MERN - https://modernmern.com
